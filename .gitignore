@@ -1,0 +1,16 @@
+env/
+__pycache__/
+*.pyc
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
